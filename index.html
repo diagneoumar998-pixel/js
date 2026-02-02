@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mini Applis JS Modernes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <h2>Mini Applis JS</h2>
+        <button onclick="afficher('app1')">Message</button>
+        <button onclick="afficher('app2')">Pair/Impair</button>
+        <button onclick="afficher('app3')">Multiplication</button>
+        <button onclick="afficher('app4')">Majorité</button>
+        <button onclick="afficher('app5')">Calculatrice</button>
+        <button onclick="afficher('app6')">Fruits</button>
+        <button onclick="afficher('app7')">Plus grand</button>
+        <button onclick="afficher('app8')">Compter</button>
+    </div>
+
+    <div class="content">
+        <!-- 1. Message -->
+        <section id="app1">
+            <h2>Afficher un message</h2>
+            <button class="action"
+                onclick="document.getElementById('msg').textContent='Make yourself at home🏠'">Clique-moi</button>
+            <p id="msg"> Hello Guys!</p>
+        </section>
+
+        <!-- 2. Pair ou impair -->
+        <section id="app2">
+            <h2>Pair ou Impair</h2>
+            <input type="number" id="nbPair" placeholder="Entrez un nombre">
+            <button class="action" onclick="verifierPair()">Vérifier</button>
+            <p id="resPair"></p>
+        </section>
+
+        
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
